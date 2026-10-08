@@ -4,7 +4,7 @@ import LegalPage from "../../components/LegalPage";
 export const metadata: Metadata = {
   title: "Privacy Policy | PipeHive",
   description:
-    "How PIPEHIVE TECH LTD. collects, uses and protects information in the PipeHive field operations application.",
+    "How PIPEHIVE TECH INC. collects, uses and protects information in the PipeHive field operations application.",
 };
 
 export default function Privacy() {
@@ -12,7 +12,7 @@ export default function Privacy() {
     <LegalPage title="Privacy Policy" updated="Last updated 23 September 2026">
       <p>
         PipeHive is operational software for pipeline and field construction, published by
-        PIPEHIVE TECH LTD. (&quot;PipeHive&quot;, &quot;we&quot;), a British Columbia company. This
+        PIPEHIVE TECH INC. (&quot;PipeHive&quot;, &quot;we&quot;), a British Columbia company. This
         policy explains what the PipeHive mobile and desktop applications collect, why, and
         what choices you have.
       </p>
@@ -111,6 +111,15 @@ export default function Privacy() {
         requires them, including where records must be kept for regulatory, contractual or
         quality-assurance reasons. Account records are retained while your account is active.
       </p>
+      <p>
+        When you delete your account, your sign-in and personal profile information are removed.
+        Project records you created or completed are not deleted: they belong to the company or
+        project operator you did the work for, are retained to meet that company&rsquo;s legal and
+        regulatory obligations, and continue to show your name. Deleted data may persist for a
+        limited period in routine system backups before those backups age out. See{" "}
+        <a href="/delete-account">Delete your account</a> for the full list of what is deleted and
+        what is kept.
+      </p>
 
       <h3>Your choices and rights</h3>
       <p>
@@ -120,10 +129,16 @@ export default function Privacy() {
         PipeHive.
       </p>
       <p>
-        Subject to applicable law, you may request access to the personal information we hold
-        about you, correction of inaccurate information, or deletion of your account. Where your
-        employer or the project operator controls the records, we will direct the request to them
-        or act on their instruction. Contact us at the address below.
+        You can delete your account yourself in the app, under <strong>Profile &amp; Settings →
+        Account → Delete My Account</strong>, or from the{" "}
+        <a href="/delete-account">Delete your account</a> page if you can no longer sign in.
+      </p>
+      <p>
+        Subject to applicable law, you may also request access to the personal information we hold
+        about you, or correction of inaccurate information. Where your employer or the project
+        operator controls the records — which is the case for project records that remain under
+        your name after deletion — we will direct the request to them or act on their instruction.
+        Contact us at the address below.
       </p>
 
       <h3>Demonstration and beta access</h3>
@@ -155,7 +170,7 @@ export default function Privacy() {
 
       <h3>Contact</h3>
       <p>
-        PIPEHIVE TECH LTD., British Columbia, Canada —{" "}
+        PIPEHIVE TECH INC., British Columbia, Canada —{" "}
         <a href="mailto:c.w.larsen@pipehive.net">c.w.larsen@pipehive.net</a>
       </p>
     </LegalPage>

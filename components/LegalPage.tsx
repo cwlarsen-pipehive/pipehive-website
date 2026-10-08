@@ -36,7 +36,7 @@ export default function LegalPage({
       </section>
 
       <footer>
-        <span>PIPEHIVE TECH LTD. © 2026</span>
+        <span>PIPEHIVE TECH INC. © 2026</span>
         <div>
           <a href="/privacy">Privacy</a>
           <a href="/support">Support</a>

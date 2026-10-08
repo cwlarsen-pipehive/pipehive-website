@@ -12,14 +12,14 @@ export default function Support() {
     <LegalPage title="Support" updated="PipeHive application support">
       <p>
         PipeHive is operational software for pipeline and field construction, published by
-        PIPEHIVE TECH LTD. If something is not working, or you need access, contact us
+        PIPEHIVE TECH INC. If something is not working, or you need access, contact us
         directly — a person answers.
       </p>
       <p>
         <strong>Email</strong> —{" "}
         <a href="mailto:c.w.larsen@pipehive.net">c.w.larsen@pipehive.net</a>
         <br />
-        PIPEHIVE TECH LTD., British Columbia, Canada
+        PIPEHIVE TECH INC., British Columbia, Canada
       </p>
       <p>
         When reporting a problem, it helps to include your device and operating system, the
@@ -60,10 +60,13 @@ export default function Support() {
         confirm your membership, then sign out and back in.
       </p>
       <p>
-        <strong>How do I delete my account or my data?</strong> Email us at the address above. If
-        your records belong to a project run by your employer or a project operator, we will
-        direct the request to them or act on their instruction — see our{" "}
-        <a href="/privacy">Privacy Policy</a>.
+        <strong>How do I delete my account or my data?</strong> You can delete your account
+        yourself, in the app: <strong>Profile &amp; Settings → Account → Delete My Account</strong>.
+        You will be asked for your password to confirm. If you can no longer open the app, email
+        us at the address above. Project records you created stay with the company that operates
+        the project and continue to show your name — see{" "}
+        <a href="/delete-account">Delete your account</a> for exactly what is deleted and what is
+        kept, and our <a href="/privacy">Privacy Policy</a>.
       </p>
 
       <h3>Reporting a security issue</h3>

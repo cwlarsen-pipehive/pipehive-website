@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "PipeHive | Field operations for pipeline construction",
-  description: "Field operations software for pipeline construction by PIPEHIVE TECH LTD.",
+  description: "Field operations software for pipeline construction by PIPEHIVE TECH INC.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
