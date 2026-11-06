@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 // 25 MB. So the binary lives on a GitHub release of this repository and the site links to
 // it. Keep the tag and asset name in step with the release, or this 404s.
 const RELEASE_TAG = "desktop-v1.0.1";
-const ASSET = "PipeHive-Setup-1.0.1.exe";
+const ASSET = "PipeHive.Setup.1.0.1.exe";
 const DOWNLOAD_URL = `https://github.com/cwlarsen-pipehive/pipehive-website/releases/download/${RELEASE_TAG}/${ASSET}`;
 
 export default function Download() {
