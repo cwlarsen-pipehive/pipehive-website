@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function Privacy() {
   return (
-    <LegalPage title="Privacy Policy" updated="Last updated 23 September 2026">
+    <LegalPage title="Privacy Policy" updated="Last updated 9 December 2026">
       <p>
         PipeHive is operational software for pipeline and field construction, published by
         PIPEHIVE TECH INC. (&quot;PipeHive&quot;, &quot;we&quot;), a British Columbia company. This
@@ -48,13 +48,23 @@ export default function Privacy() {
         hosting processor.
       </p>
       <p>
-        <strong>Location.</strong> When location sharing is enabled, PipeHive collects precise
-        device location to show active crews on the project spread, to support workday and
-        timesheet tracking, and to give emergency responders positional awareness. On supported
-        devices this can include location collected while the app is in the background, so that
-        a crew member&apos;s position remains current during an active workday or an emergency
-        without the app being kept open. Location sharing can be turned off in the app, and
-        device-level location permission can be withdrawn at any time in your device settings.
+        <strong>Location.</strong> PipeHive collects precise device location only while you have
+        an active workday on a project. A workday begins when you start it &mdash; on projects
+        that require a daily hazard assessment (FLHA), submitting that assessment is the same
+        action that starts the workday and the location sharing together &mdash; and it ends when
+        you tap End Workday. If you are still working when the project&apos;s end-of-day time
+        passes, choosing Overtime keeps the same workday open; if that prompt goes unanswered the
+        workday closes automatically after a short grace period, and location collection ends
+        with it. Location is used to show active crews on the project spread, to support workday
+        and timesheet tracking, and to give emergency responders positional awareness.
+      </p>
+      <p>
+        On both iOS and Android this includes location collected while PipeHive is in the
+        background or closed, so that a crew member&apos;s position remains current during an
+        active workday or an emergency without the app being kept open. There is no setting in
+        PipeHive that shares your location outside an active workday. You can withdraw the
+        system location permission at any time in your device settings, which stops collection
+        entirely.
       </p>
       <p>
         <strong>Photos, camera and documents.</strong> When you attach a photo, scan a document,
@@ -123,10 +133,11 @@ export default function Privacy() {
 
       <h3>Your choices and rights</h3>
       <p>
-        You can turn off location sharing in the app, and withdraw location, camera, photo or
-        notification permissions in your device settings, at any time. Withdrawing a permission
-        disables the feature that depends on it, but does not otherwise prevent you using
-        PipeHive.
+        Location is collected only during an active workday, so ending your workday &mdash; or
+        letting it close automatically at the end of the day &mdash; stops it. You can also
+        withdraw location, camera, photo or notification permissions in your device settings at
+        any time. Withdrawing a permission disables the feature that depends on it, but does not
+        otherwise prevent you using PipeHive.
       </p>
       <p>
         You can delete your account yourself in the app, under <strong>Profile &amp; Settings →
@@ -158,7 +169,10 @@ export default function Privacy() {
       <h3>Security</h3>
       <p>
         Access is authenticated, transport is encrypted, and server-side rules and trusted
-        server functions restrict what each account can read and write. No system is perfectly
+        server functions restrict what each account can read and write. Data that PipeHive stores
+        on your device &mdash; cached project records, work queued while you are out of signal,
+        and your saved session &mdash; is encrypted on the device, with the key held in the
+        platform keystore (the iOS Keychain or the Android Keystore). No system is perfectly
         secure, and we do not claim otherwise.
       </p>
 
